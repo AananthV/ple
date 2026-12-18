@@ -8,6 +8,10 @@ The harness targets multi-hour structural, civil, electrical, and mechanical eng
 
 We plan to build the harness on `agy acp` and bridge it to the PLE competition WebSocket protocol. Final evaluation is tied to a single 40-character Git commit SHA that holds both the harness code and the dev-set evaluation outputs.
 
+## Research Notes
+
+- [PLE study](docs/ple-study.md): the evaluation kit and harness contract, rules and scoring, representative dev tasks, and the `agy acp` integration plan with open questions.
+
 ## Expected Submission Layout
 
 | Path | Purpose |
